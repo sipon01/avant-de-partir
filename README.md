@@ -15,8 +15,9 @@ Puis ouvrir http://localhost:8765.
 
 ## Installer sur l'iPhone
 
-1. Mettre le contenu de `app/` en ligne en **HTTPS** (GitHub Pages, Netlify, Cloudflare Pages…).
-2. Sur l'iPhone, ouvrir l'adresse dans **Safari**.
+1. L'application est en ligne : https://sipon01.github.io/avant-de-partir/
+   (chaque envoi sur la branche `main` la met à jour).
+2. Sur l'iPhone, ouvrir cette adresse dans **Safari**.
 3. Toucher **Partager**, puis **Sur l'écran d'accueil**.
 4. Ouvrir l'application depuis sa nouvelle icône, **puis seulement** personnaliser les listes
    (Safari et l'application installée ne partagent pas forcément leurs données).
